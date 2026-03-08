@@ -2,7 +2,7 @@
 
 ## 목적
 
-OpenClaw를 써보고 싶지만 회사에서 금지된 경우, Claude Code / Gemini CLI / Codex 같은 CLI 툴로 유사한 에이전트 경험을 구현하는 템플릿이다.
+OpenClaw를 써보고 싶지만 회사에서 금지된 경우, Claude Code / Gemini CLI / Codex 같은 CLI 툴로 유사한 에이전트 경험을 구현하도록 그대로 복사한 템플릿이다.
 
 원본 템플릿 출처: https://github.com/openclaw/openclaw/tree/main/docs/reference/templates
 
